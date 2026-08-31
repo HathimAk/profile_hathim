@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<rect width="160" height="160" fill="#cccccc"/>
+<circle cx="80" cy="58" r="30" fill="#888888"/>
+<path d="M25 145c8-38 30-55 55-55s47 17 55 55" fill="#888888"/>
+<text x="80" y="154" text-anchor="middle" font-family="Arial" font-size="10" fill="#333333">PROFILE</text>
+</svg>
